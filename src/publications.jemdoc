@@ -1,48 +1,80 @@
 # jemdoc: menu{MENU}{publications.html}, nodate
 == Publications (Selected)
 
-*Notice:* 1. Some documents from this page are copyright to the respective publishing companies or organizations that publish these papers. Use of the copies obtained here are for academic and educational purposes only. 2. All *cites* are sourced from Google scholar and were updated on Jan 2024.
+*Notice:* 1. Some documents from this page are copyright to the respective publishing companies or organizations that publish these papers. Use of the copies obtained here are for academic and educational purposes only. 2. All *cites* are sourced from Google Scholar and were updated on Dec. 2026 (603 citations, h-index 8, i10-index 7 in total).
+
+== 2026
+- W. Wang, S. Luo, *Z. Luo*, M. Fang, Z. Deng \n
+  *Adaptive Worker Assignment for the Flow Shop Scheduling with Human Diverse Behaviors* \n
+  Advances in Industrial and Manufacturing Engineering, 100188, 2026. \[*1* cite\]
+- W. Luo, S. Luo, *Z. Luo*, W. Xu \n
+  *Semantic Communication Framework for Anomalous Sound Detection* \n
+  IEEE Communications Letters, 2026.
+- S. Luo, D. Ying, *Z. Luo*, W. Xu \n
+  *Edge-based Approximate Caching for Fast and Scalable Text-to-Image Diffusion Models* \n
+  IEEE Transactions on Network and Service Management, 2026.
+
+== 2025
+- Y. Ding, S. Luo, *Z. Luo*, W. Xu \n
+  *FedBDS: Auction-Based Incentive Mechanism for Adaptive Participation and Data Balance in Federated Learning* \n
+  IEEE Global Communications Conference (GLOBECOM'2025). \[CCF-C\]
 
 == 2024
 - *Z. Luo*, Y. Zhang, S. Luo \n
   *A Token-based Transition-Aware Joint Framework for Multi-Span Question Answering* \n
-  **Information Processing \& Management (IPM'2024). \n
-  \[SCI一区TOP期刊; CCF-B\]** \n
+  Information Processing \& Management (IPM'2024). \[SCI一区TOP期刊; CCF-B\] \[*6* cites\] \n
   \[~[../misc/IPM2024.pdf paper]~\] ~~ \[~[https://github.com/carrotsx/Resources/tree/main/Datasets/MSQA/CLEAN1.0 data]~\] ~~ \[~[https://github.com/carrotsx/toast/ code]~\]
-#You can download a sample version of CLEAN 1.0 dataset [../misc/clean_v1.0_sample.json here]. Please note that this is a limited version, and the full dataset will be released after undergoing the review process. 
+- Y. Zhang, *Z. Luo*, Z. Ding \n
+  *A Simple and Effective Span Interaction Modeling Method for Enhancing Multiple Span Question Answering* \n
+  CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC'2024). \[CCF-C\] \[*2* cites\]
+- *Z. Luo*, Y. Zhang, S. Luo, Y. Zhao, W. Lyu \n
+  *A Dataset of Open-Domain Question Answering with Multiple-Span Answers* \n
+  arXiv preprint arXiv:2402.09923, 2024. \[*2* cites\] \n
+  \[~[https://arxiv.org/abs/2402.09923 arXiv]~\]
+- X. Weng, S. Luo, *Z. Luo*, D. Liu, W. Xu \n
+  *Potential Game Based Task Offloading in Aerial-Aided Edge Computing* \n
+  International Conference on Mobility, Sensing and Networking (MSN'2024). \[CCF-C\] \[*1* cite\]
+- S. Yan, *Z. Luo*, S. Luo, Y. Qiu \n
+  *W2CL: A Multi-task Learning Approach to Improve Domain-Specific Sentence Classification through Word Classification and Contrastive Learning* \n
+  CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC'2024). \[CCF-C\]
 
-#\n
-# - *Prediction files* \n
-# We locate the prediction files here for your review and verification: \n
-# [../misc/roberta_base_joint_msqa_expand_results.txt roberta_base_TOAST_joint_MSQA-Exp] ~~~~ \n
-# [../misc/roberta_base_tag_msqa_expand_results.txt roberta_base_TOAST_tag_MSQA-Exp]
-# \n
+== 2023
+- *Z. Luo*, S. Yan, S. Luo \n
+  *Multitask Fine Tuning on Pretrained Language Model for Retrieval-Based Question Answering in Automotive Domain* \n
+  Mathematics 11(12), 2733, 2023. \[*8* cites\]
+- *Z. Luo*, Y. Liu, S. Luo \n
+  *A Convolutional Sequence-to-Sequence Attention Fusion Framework for Commonsense Causal Reasoning* \n
+  Mathematics 11(23), 4796, 2023.
+
+== 2022
+- J. Li, *Z. Luo*, H. Huang, Z. Ding \n
+  *Towards Knowledge-based Tourism Chinese Question Answering System* \n
+  Mathematics 10(4), 664, 2022. \[*16* cites\]
+
 == 2021
 - X. Luo, L. Bo, J. Wu, L. Li, *Z. Luo*, Y. Yang, K. Yang \n
   *AliCoCo2: Commonsense Knowledge Extraction, Representation and Application in E-commerce* \n
-  **ACM SIGKDD Conference on Knowledge Discovery (SIGKDD'2021).\n
-  \[CCF-A\] \[*13* cites\]**
+  ACM SIGKDD Conference on Knowledge Discovery (SIGKDD'2021). \[CCF-A\] \[*27* cites\]
+
 == 2019
-- *Z. Luo*, S. Hang, KQ. Zhu \n
-  *Knowledge empowered prominent aspect extraction from product reviews* \n
-  **Information Processing \& Management (IPM'2019). \n
-  \[SCI一区TOP期刊; CCF-B\] \[*56* cites\]**
+- *Z. Luo*, S. Huang, K. Zhu \n
+  *Knowledge Empowered Prominent Aspect Extraction from Product Reviews* \n
+  Information Processing \& Management (IPM'2019). \[SCI一区TOP期刊; CCF-B\] \[*74* cites\]
+
 == 2018
-- *Z. Luo*, S. Hang, FF. Xu, BY. Lin, H. Shi, KQ. Zhu \n
+- *Z. Luo*, S. Huang, FF. Xu, BY. Lin, H. Shi, K. Zhu \n
   *ExtRA: Extracting Prominent Review Aspects from Customer Feedback* \n
-  **Conference on Empirical Methods in Natural Language Processing (EMNLP'2018). \n
-  \[CCF-B\] \[*14* cites\]**
-- Y. Liu, *Z. Luo*, KQ. Zhu \n
+  Conference on Empirical Methods in Natural Language Processing (EMNLP'2018). \[CCF-B\] \[*18* cites\]
+- Y. Liu, *Z. Luo*, K. Zhu \n
   *Controlling Length in Abstractive Summarization Using a Convolutional Neural Network* \n
-  **Conference on Empirical Methods in Natural Language Processing (EMNLP'2018). \n
-  \[CCF-B\] \[*80* cites\]**
+  Conference on Empirical Methods in Natural Language Processing (EMNLP'2018). \[CCF-B\] \[*106* cites\]
+
 == 2017
-- BY. Lin, FF. Xu, *Z. Luo*, KQ. Zhu \n
-  *Multi-channel bilstm-crf model for emerging named entity recognition in social media* \n
-  **Workshop on Noisy User-generated Text  (WNUT@EMNLP'2017). \n
-  \[*152* cites\]**
+- BY. Lin, FF. Xu, *Z. Luo*, K. Zhu \n
+  *Multi-channel BiLSTM-CRF Model for Emerging Named Entity Recognition in Social Media* \n
+  Workshop on Noisy User-generated Text (WNUT@EMNLP'2017). \[*176* cites\]
+
 == 2016
- *Z. Luo*, Y. Sha, KQ. Zhu \n
+- *Z. Luo*, Y. Sha, KQ. Zhu, S. Hwang, Z. Wang \n
   *Commonsense Causal Reasoning between Short Texts* \n
-  **Principles of Knowledge Representation and Reasoning (KR'2016). \n
-  \[CCF-B\] [*110* cites\]**
+  Principles of Knowledge Representation and Reasoning (KR'2016). \[CCF-B\] \[*166* cites\]
